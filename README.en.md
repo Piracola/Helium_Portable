@@ -21,8 +21,6 @@ Portable Windows build of [Helium](https://github.com/imputnet/helium) with Chro
 
 For now, every upstream version upgrade creates a new GitHub Release.
 
-The build system is provided by [ChromiumPortable](https://github.com/Piracola/ChromiumPortable); this repository only holds the build configuration. For a local build, see the core repository's [development docs](https://github.com/Piracola/ChromiumPortable/blob/main/docs/DEVELOPMENT.md).
-
 ## Quick start
 
 1. Download the latest archive from [Releases](https://github.com/Piracola/Helium_Portable/releases/latest) — `Helium_<version>_<date>.7z` for x64, `Helium_arm64_<version>_<date>.7z` for Windows on Arm — and extract it anywhere.
@@ -81,18 +79,27 @@ Delete the extraction root. The portable build writes nothing to the registry.
 
 ## Related projects
 
-- [ChromiumPortable](https://github.com/Piracola/ChromiumPortable): shared build core
-- [Chrome-Portable](https://github.com/Piracola/Chrome-Portable): the Google Chrome portable build
-- [Edge_Portable](https://github.com/Piracola/Edge_Portable): the Microsoft Edge portable build
-- [Brave_Portable](https://github.com/Piracola/Brave_Portable): the Brave portable build
-- [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable): the Vivaldi portable build
-- [Thorium_Portable](https://github.com/Piracola/Thorium_Portable): the Thorium portable build
-- [Opera_Portable](https://github.com/Piracola/Opera_Portable): the Opera portable build
-- [CSE360_Portable](https://github.com/Piracola/CSE360_Portable): the 360 Extreme Explorer X portable build
-- [Download site](https://piracola.github.io/ChromiumPortable/en/): download entry point and documentation for every portable build
+<details>
+<summary>All channels</summary>
+
+| Project | Repository |
+| --- | --- |
+| **Build core** | [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) |
+| **Google Chrome Portable** | [Chrome-Portable](https://github.com/Piracola/Chrome-Portable) |
+| **Microsoft Edge Portable** | [Edge_Portable](https://github.com/Piracola/Edge_Portable) |
+| **Brave Portable** | [Brave_Portable](https://github.com/Piracola/Brave_Portable) |
+| **Vivaldi Portable** | [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable) |
+| **Thorium Portable** | [Thorium_Portable](https://github.com/Piracola/Thorium_Portable) |
+| **Opera Portable** | [Opera_Portable](https://github.com/Piracola/Opera_Portable) |
+| **360 Chrome X Portable** | [CSE360_Portable](https://github.com/Piracola/CSE360_Portable) |
+| **Download site** | [piracola.github.io/ChromiumPortable](https://piracola.github.io/ChromiumPortable/en/) |
+
+</details>
 
 <details>
 <summary>Credits</summary>
+
+The build system is provided by [ChromiumPortable](https://github.com/Piracola/ChromiumPortable); this repository only holds the build configuration. For a local build, see the core repository's [development docs](https://github.com/Piracola/ChromiumPortable/blob/main/docs/DEVELOPMENT.md).
 
 | Project | Role |
 | --- | --- |

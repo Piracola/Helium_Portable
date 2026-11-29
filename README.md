@@ -21,8 +21,6 @@
 
 目前每个上游版本升级都会创建一条新的 GitHub Release。
 
-构建系统由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 提供，本仓库只保存构建配置；本地构建步骤见核心仓的[开发文档](https://github.com/Piracola/ChromiumPortable/blob/main/docs/DEVELOPMENT.md)。
-
 ## 快速开始
 
 1. 从 [Releases](https://github.com/Piracola/Helium_Portable/releases/latest) 下载最新压缩包（`Helium_<版本>_<日期>.7z` 为 x64，`Helium_arm64_<版本>_<日期>.7z` 为 Windows on Arm），解压到任意位置。
@@ -81,18 +79,27 @@ Helium Windows 自带的 WinSparkle 更新器会把官方安装器装到 `%LOCAL
 
 ## 相关项目
 
-- [ChromiumPortable](https://github.com/Piracola/ChromiumPortable)：通用构建核心
-- [Chrome-Portable](https://github.com/Piracola/Chrome-Portable)：同系列 Google Chrome 便携版
-- [Edge_Portable](https://github.com/Piracola/Edge_Portable)：同系列 Microsoft Edge 便携版
-- [Brave_Portable](https://github.com/Piracola/Brave_Portable)：同系列 Brave 便携版
-- [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable)：同系列 Vivaldi 便携版
-- [Thorium_Portable](https://github.com/Piracola/Thorium_Portable)：同系列 Thorium 便携版
-- [Opera_Portable](https://github.com/Piracola/Opera_Portable)：同系列 Opera 便携版
-- [CSE360_Portable](https://github.com/Piracola/CSE360_Portable)：同系列 360 极速浏览器 X 便携版
-- [下载站](https://piracola.github.io/ChromiumPortable/)：所有便携版的下载入口与使用说明
+<details>
+<summary>全部渠道</summary>
+
+| 项目 | 仓库 |
+| --- | --- |
+| **构建核心** | [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) |
+| **Google Chrome 便携版** | [Chrome-Portable](https://github.com/Piracola/Chrome-Portable) |
+| **Microsoft Edge 便携版** | [Edge_Portable](https://github.com/Piracola/Edge_Portable) |
+| **Brave 便携版** | [Brave_Portable](https://github.com/Piracola/Brave_Portable) |
+| **Vivaldi 便携版** | [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable) |
+| **Thorium 便携版** | [Thorium_Portable](https://github.com/Piracola/Thorium_Portable) |
+| **Opera 便携版** | [Opera_Portable](https://github.com/Piracola/Opera_Portable) |
+| **360 极速浏览器 X 便携版** | [CSE360_Portable](https://github.com/Piracola/CSE360_Portable) |
+| **下载站** | [piracola.github.io/ChromiumPortable](https://piracola.github.io/ChromiumPortable/) |
+
+</details>
 
 <details>
 <summary>致谢</summary>
+
+构建系统由 [ChromiumPortable](https://github.com/Piracola/ChromiumPortable) 提供，本仓库只保存构建配置；本地构建步骤见核心仓的[开发文档](https://github.com/Piracola/ChromiumPortable/blob/main/docs/DEVELOPMENT.md)。
 
 | 项目 | 说明 |
 | --- | --- |
