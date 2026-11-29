@@ -84,6 +84,12 @@ Delete the extraction root. The portable build writes nothing to the registry.
 - [ChromiumPortable](https://github.com/Piracola/ChromiumPortable): shared build core
 - [Chrome-Portable](https://github.com/Piracola/Chrome-Portable): the Google Chrome portable build
 - [Edge_Portable](https://github.com/Piracola/Edge_Portable): the Microsoft Edge portable build
+- [Brave_Portable](https://github.com/Piracola/Brave_Portable): the Brave portable build
+- [Vivaldi_Portable](https://github.com/Piracola/Vivaldi_Portable): the Vivaldi portable build
+- [Thorium_Portable](https://github.com/Piracola/Thorium_Portable): the Thorium portable build
+- [Opera_Portable](https://github.com/Piracola/Opera_Portable): the Opera portable build
+- [CSE360_Portable](https://github.com/Piracola/CSE360_Portable): the 360 Extreme Explorer X portable build
+- [Download site](https://piracola.github.io/ChromiumPortable/en/): download entry point and documentation for every portable build
 
 <details>
 <summary>Credits</summary>
